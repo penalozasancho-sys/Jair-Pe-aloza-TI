@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jair Peñaloza | Portafolio TI</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f5f8;
+  color: #263445;
+  line-height: 1.7;
+}
+
+header {
+  background: #102b49;
+  color: white;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 36px;
+  letter-spacing: 1px;
+}
+
+header p {
+  color: #d5e2ef;
+  margin-top: 8px;
+}
+
+nav {
+  background: #193c60;
+  padding: 14px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #8fc5ff;
+}
+
+.container {
+  max-width: 950px;
+  margin: 30px auto;
+  padding: 0 18px;
+}
+
+section {
+  background: white;
+  padding: 28px;
+  margin-bottom: 22px;
+  border-radius: 10px;
+  border: 1px solid #e1e7ef;
+  box-shadow: 0 3px 12px rgba(0,0,0,.04);
+}
+
+h2 {
+  color: #102b49;
+  border-bottom: 2px solid #dce5ef;
+  padding-bottom: 10px;
+  margin-bottom: 18px;
+}
+
+.certificado {
+  background: #f3f6fa;
+  padding: 16px;
+  margin: 12px 0;
+  border-left: 4px solid #1c568a;
+  border-radius: 5px;
+}
+
+.certificado a {
+  color: #18558c;
+  font-weight: bold;
+}
+
+.etiqueta {
+  display: inline-block;
+  background: #e9f0f8;
+  color: #173c60;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin: 5px;
+  font-size: 13px;
+}
+
+.contacto a {
+  color: #18558c;
+  text-decoration: none;
+}
+
+footer {
+  background: #102b49;
+  color: white;
+  text-align: center;
+  padding: 22px;
+  font-size: 14px;
+}
+
+@media(max-width:600px) {
+  header h1 { font-size: 27px; }
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+  section { padding: 20px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>JAIR PEÑALOZA</h1>
+  <p>Técnico en Redes y Seguridad Informática</p>
+  <p>Formación tecnológica | Redes | Ciberseguridad</p>
+</header>
+
+<nav>
+  <a href="#perfil">Sobre mí</a>
+  <a href="#formacion">Formación</a>
+  <a href="#certificados">Certificaciones</a>
+  <a href="#conocimientos">Conocimientos</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<div class="container">
+
+<section id="perfil">
+  <h2>Sobre mí</h2>
+  <p>
+    Estudiante de Redes y Seguridad Informática en SENATI.
+    Interesado en el desarrollo de soluciones tecnológicas,
+    administración de redes y seguridad informática.
+    Mi objetivo es fortalecer mis conocimientos técnicos,
+    obtener experiencia profesional y continuar creciendo
+    en el sector de las tecnologías de la información.
+  </p>
+</section>
+
+<section id="formacion">
+  <h2>Formación académica</h2>
+  <h3>SENATI</h3>
+  <p>Especialidad: Redes y Seguridad Informática</p>
+  <p>Estado: En formación</p>
+</section>
+
+<section id="certificados">
+  <h2>Certificaciones y cursos</h2>
+  <p>
+    Formación complementaria realizada mediante
+    Cisco Networking Academy.
+  </p>
+
+  <div class="certificado">
+    <h3>Certificado Cisco 01</h3>
+    <p>Introducción a la Seguridad Cibernética.</p>
+    <a href="certificados/certificado-01.pdf">
+      Ver certificado
+    </a>
+  </div>
+
+  <div class="certificado">
+    <h3>Certificado Cisco 02</h3>
+    <p>Networking Essentials.</p>
+    <a href="certificados/certificado-02.pdf">
+      Ver certificado
+    </a>
+  </div>
+
+  <div class="certificado">
+    <h3>Certificado Cisco 03</h3>
+    <p>IT Essentials.</p>
+    <a href="certificados/certificado-03.pdf">
+      Ver certificado
+    </a>
+  </div>
+
+  <div class="certificado">
+    <h3>Certificado Cisco 04</h3>
+    <p>CCNAv7: Introducción a Redes.</p>
+    <a href="certificados/certificado-04.pdf">
+      Ver certificado
+    </a>
+  </div>
+</section>
+
+<section id="conocimientos">
+  <h2>Áreas de conocimiento</h2>
+  <p>
+    Áreas de formación e interés profesional:
+  </p>
+  <span class="etiqueta">Redes informáticas</span>
+  <span class="etiqueta">Cisco</span>
+  <span class="etiqueta">TCP/IP</span>
+  <span class="etiqueta">Seguridad informática</span>
+  <span class="etiqueta">Infraestructura TI</span>
+  <span class="etiqueta">Ciberseguridad</span>
+</section>
+
+<section id="contacto" class="contacto">
+  <h2>Contacto</h2>
+  <p>
+    GitHub:
+    <a href="https://github.com/penalozasancho-sys"
+       target="_blank">
+       github.com/penalozasancho-sys
+    </a>
+  </p>
+  <p>
+    Correo: penalozasancho@gmail.com
+  </p>
+  <p>
+    LinkedIn: https://www.linkedin.com/in/jair-alexander-pe%C3%B1aloza-sancho-b9705143a/
+  </p>
+</section>
+
+</div>
+
+<footer>
+  <p>Jair Peñaloza | Portafolio Profesional</p>
+  <p>Redes y Seguridad Informática | SENATI</p>
+</footer>
+
+</body>
+</html>
